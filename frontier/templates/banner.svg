@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-label="Wanted poster: Mohamed Mufeed J, full-stack MERN developer, wanted for building APIs, RBAC systems, payments, RAG pipelines and AI agents. Reward: hire on sight."><!--FONTS--><style>.f-slab{font-family:'Alfa Slab One',Rockwell,Georgia,serif}.f-cond{font-family:Oswald,'Arial Narrow',sans-serif}.f-print{font-family:'IM Fell English',Georgia,serif}.f-sc{font-family:'IM Fell English SC',Georgia,serif}.f-hand{font-family:'Cedarville Cursive',cursive}</style>
+  <style>
+    .rd-glow{animation:rdflick 4s steps(1) infinite}
+    .rd-sway{transform-box:view-box;transform-origin:500px 46px;animation:rdsway 7s ease-in-out infinite}
+    .rd-jolt{animation:rdjolt 8s linear infinite}
+    .rd-hole{opacity:0;animation:rdhole 8s steps(1) infinite}
+    .rd-h1{animation-delay:2.2s}.rd-h2{animation-delay:2.6s}.rd-h3{animation-delay:3s}
+    .rd-flash{opacity:0;animation:rdflash 8s steps(1) infinite}
+    .rd-dust{fill:#e6d3a6;animation:rddust 11s linear infinite}
+    .rd-grain{animation:rdgrain .5s steps(3) infinite}
+    .rd-flutter{transform-box:fill-box;transform-origin:left top;animation:rdflut 2.4s ease-in-out infinite}
+    @keyframes rdflick{0%{opacity:.82}12%{opacity:.95}20%{opacity:.78}33%{opacity:1}47%{opacity:.86}61%{opacity:.97}75%{opacity:.8}88%{opacity:.93}}
+    @keyframes rdsway{0%,100%{transform:rotate(-.8deg)}50%{transform:rotate(.9deg)}}
+    @keyframes rdjolt{0%,27%{transform:translate(0,0)}27.5%{transform:translate(2px,-1px)}28.5%{transform:translate(0,0)}32.5%{transform:translate(-2px,1px)}33.5%{transform:translate(0,0)}37.5%{transform:translate(2px,1px)}38.5%,100%{transform:translate(0,0)}}
+    @keyframes rdhole{0%{opacity:0}1%,96%{opacity:1}100%{opacity:0}}
+    @keyframes rdflash{0%,27%{opacity:0}27.2%{opacity:.35}28%{opacity:0}32.2%{opacity:.3}33%{opacity:0}37.2%{opacity:.35}38%,100%{opacity:0}}
+    @keyframes rddust{from{transform:translate(-40px,0);opacity:0}10%{opacity:.55}to{transform:translate(1060px,-40px);opacity:0}}
+    @keyframes rdgrain{0%{transform:translate(0,0)}33%{transform:translate(-7px,4px)}66%{transform:translate(5px,-6px)}}
+    @keyframes rdflut{0%,100%{transform:rotate(0)}50%{transform:rotate(-4deg)}}
+  </style>
+  <defs>
+    <pattern id="rdPlanks" width="1000" height="58" patternUnits="userSpaceOnUse">
+      <rect width="1000" height="58" fill="#1c1410"/>
+      <path d="M0 18C200 24 420 14 640 20S900 16 1000 19M0 40C260 34 520 44 760 38S940 42 1000 40" stroke="#271b15" fill="none"/>
+      <rect y="56" width="1000" height="2" fill="#0a0706"/>
+      <circle cx="140" cy="29" r="2" fill="#0d0a08"/><circle cx="860" cy="29" r="2" fill="#0d0a08"/>
+    </pattern>
+    <radialGradient id="rdLamp" cx="500" cy="200" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c8742a" stop-opacity=".42"/><stop offset=".55" stop-color="#7a3d14" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rdVig" cx=".5" cy=".46" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></radialGradient>
+    <linearGradient id="rdPaper" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#ecdcb2"/><stop offset=".6" stop-color="#e0c994"/><stop offset="1" stop-color="#cfb27a"/></linearGradient>
+    <radialGradient id="rdBurn" cx=".5" cy=".5" r=".7"><stop offset=".62" stop-color="#8a5a2b" stop-opacity="0"/><stop offset=".92" stop-color="#6b3f17" stop-opacity=".55"/><stop offset="1" stop-color="#3b200b" stop-opacity=".85"/></radialGradient>
+    <filter id="rdTex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 .25  0 0 0 0 .15  0 0 0 0 .07  0 0 0 .3 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <filter id="rdStain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .28  0 0 0 0 .1  0 0 0 .55 -.18"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <filter id="rdGrainF" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="1" seed="11"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .75  0 0 0 .09 0"/></filter>
+    <pattern id="rdHatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="1.1" height="4" fill="#23170f" fill-opacity=".55"/></pattern>
+    <g id="rdBullet"><path d="M0 0L-16 -9M0 0L13 -12M0 0L15 8M0 0L-8 15M0 0L-14 4" stroke="#3b200b" stroke-width="1" stroke-opacity=".75"/><circle r="9" fill="#6b3f17" fill-opacity=".45"/><circle r="5.5" fill="#0d0a08"/><circle r="5.5" fill="none" stroke="#e6d3a6" stroke-width="1" stroke-opacity=".35"/></g>
+    <path id="rdDiamond" d="M0 -6L6 0L0 6L-6 0Z"/>
+  </defs>
+
+  <rect width="1000" height="480" fill="url(#rdPlanks)"/>
+  <rect class="rd-glow" width="1000" height="480" fill="url(#rdLamp)"/>
+
+  <!-- left notice: availability -->
+  <g transform="rotate(-6 200 250)">
+    <path d="M100 112L292 108L296 360L102 364Z" fill="#cdb27b"/>
+    <path d="M100 112L292 108L296 360L102 364Z" fill="url(#rdBurn)"/>
+    <text class="f-slab" x="198" y="152" text-anchor="middle" style="font-size:24px;fill:#23170f;letter-spacing:2px">NOTICE</text>
+    <path d="M128 164H268" stroke="#23170f"/>
+    <g class="f-print" style="font-size:14px;fill:#23170f" text-anchor="middle">
+      <text x="198" y="190">Now open to</text>
+      <text x="198" y="208" class="f-cond" style="font-size:13.5px;font-weight:600;letter-spacing:.5px">FULL-STACK &amp; MERN ROLES</text>
+      <text x="198" y="232">Dubai on-site or remote,</text>
+      <text x="198" y="250">and freelance contracts.</text>
+      <text x="198" y="282" class="f-cond" style="font-size:16px;font-weight:600;fill:#9b1d16;letter-spacing:1px">AVAILABLE IMMEDIATELY</text>
+      <text x="198" y="312" style="font-size:12px;font-style:italic">enquire at mohamedmufeed.pages.dev</text>
+    </g>
+  </g>
+
+  <!-- right notice: record -->
+  <g transform="rotate(7 800 240)">
+    <path d="M700 96L894 90L900 368L764 374L746 348L720 360L706 338Z" fill="#cdb27b"/>
+    <path d="M700 96L894 90L900 368L764 374L746 348L720 360L706 338Z" fill="url(#rdBurn)"/>
+    <text class="f-slab" x="800" y="136" text-anchor="middle" style="font-size:22px;fill:#23170f;letter-spacing:1px">ON RECORD</text>
+    <path d="M730 148H870" stroke="#23170f"/>
+    <g text-anchor="middle">
+      <text class="f-cond" x="800" y="186" style="font-size:30px;font-weight:700;fill:#23170f">400+</text>
+      <text class="f-print" x="800" y="204" style="font-size:12px;fill:#23170f">users on Vetsline</text>
+      <text class="f-cond" x="800" y="244" style="font-size:22px;font-weight:700;fill:#23170f">8 s to 650 ms</text>
+      <text class="f-print" x="800" y="262" style="font-size:12px;fill:#23170f">API response, 90%+ faster</text>
+      <text class="f-cond" x="800" y="302" style="font-size:30px;font-weight:700;fill:#23170f">250+</text>
+      <text class="f-print" x="800" y="320" style="font-size:12px;fill:#23170f">products across 8 roles</text>
+    </g>
+  </g>
+
+  <!-- main poster -->
+  <g class="rd-sway"><g class="rd-jolt">
+    <path d="M296 46L704 42L708 452L292 448Z" fill="#000" fill-opacity=".45" transform="translate(6 8)"/>
+    <path d="M296 46L704 42L708 452L292 448Z" fill="url(#rdPaper)"/>
+    <path d="M296 46L704 42L708 452L292 448Z" fill="url(#rdPaper)" filter="url(#rdStain)"/>
+    <path d="M296 46L704 42L708 452L292 448Z" fill="url(#rdPaper)" filter="url(#rdTex)"/>
+    <path d="M296 46L704 42L708 452L292 448Z" fill="url(#rdBurn)"/>
+    <path class="rd-flutter" d="M708 452L660 451L706 408Z" fill="#cdb27b" stroke="#6b3f17" stroke-opacity=".4"/>
+    <rect x="314" y="64" width="374" height="370" fill="none" stroke="#23170f" stroke-width="2.2"/>
+    <rect x="320" y="70" width="362" height="358" fill="none" stroke="#23170f" stroke-width=".8"/>
+    <use href="#rdDiamond" x="314" y="64" fill="#23170f"/><use href="#rdDiamond" x="688" y="64" fill="#23170f"/><use href="#rdDiamond" x="314" y="434" fill="#23170f"/><use href="#rdDiamond" x="688" y="434" fill="#23170f"/>
+    <text class="f-slab" x="500" y="130" text-anchor="middle" style="font-size:66px;fill:#23170f;letter-spacing:3px">WANTED</text>
+    <text class="f-cond" x="500" y="158" text-anchor="middle" style="font-size:16px;font-weight:500;fill:#23170f;letter-spacing:4px">FULL-STACK MERN DEVELOPER</text>
+    <path d="M352 170H648" stroke="#23170f" stroke-width="1.2"/>
+    <text class="f-cond" x="500" y="222" text-anchor="middle" style="font-size:36px;font-weight:700;fill:#23170f;letter-spacing:1px">MOHAMED MUFEED J</text>
+    <text class="f-cond" x="500" y="246" text-anchor="middle" style="font-size:11.5px;font-weight:500;fill:#3b2414;letter-spacing:1px">LAST SEEN: NUTZ TECHNOVATION, MAR 2025 – OCT 2026</text>
+    <path d="M400 260H600" stroke="#23170f" stroke-width=".8"/>
+    <text class="f-cond" x="500" y="284" text-anchor="middle" style="font-size:14px;font-weight:600;fill:#23170f;letter-spacing:.5px">WANTED FOR BUILDING REST APIS, RBAC SYSTEMS,</text>
+    <text class="f-cond" x="500" y="304" text-anchor="middle" style="font-size:14px;font-weight:600;fill:#23170f;letter-spacing:.5px">RAZORPAY PAYMENTS, RAG PIPELINES &amp; AI AGENTS.</text>
+    <text class="f-print" x="500" y="332" text-anchor="middle" style="font-size:13px;font-style:italic;fill:#3b2414">Known to ride with React, Node.js, PostgreSQL, Supabase &amp; AWS.</text>
+    <text class="f-print" x="500" y="350" text-anchor="middle" style="font-size:13px;font-style:italic;fill:#3b2414">Armed with a B.Tech in Information Technology.</text>
+    <path d="M352 366H648" stroke="#23170f" stroke-width="1"/>
+    <text class="f-cond" x="500" y="388" text-anchor="middle" style="font-size:13px;font-weight:500;fill:#23170f;letter-spacing:6px">REWARD</text>
+    <text class="f-slab" x="500" y="414" text-anchor="middle" style="font-size:24px;fill:#9b1d16;letter-spacing:2px">HIRE ON SIGHT</text>
+    <use href="#rdBullet" class="rd-hole rd-h1" x="398" y="108"/>
+    <use href="#rdBullet" class="rd-hole rd-h2" x="640" y="300"/>
+    <use href="#rdBullet" class="rd-hole rd-h3" x="384" y="410"/>
+    <circle cx="500" cy="54" r="7" fill="#3a3a3a"/><circle cx="498" cy="52" r="3" fill="#6b6b6b"/>
+  </g></g>
+
+  <text class="f-cond" x="56" y="240" transform="rotate(-90 56 240)" text-anchor="middle" style="font-size:15px;font-weight:500;fill:#e6d3a6;fill-opacity:.55;letter-spacing:7px">TERRITORY OF DUBAI</text>
+  <text class="f-cond" x="944" y="240" transform="rotate(90 944 240)" text-anchor="middle" style="font-size:15px;font-weight:500;fill:#e6d3a6;fill-opacity:.55;letter-spacing:7px">ON GITHUB SINCE MMXXIII</text>
+
+  <circle class="rd-dust" cx="0" cy="390" r="1.8"/><circle class="rd-dust" cx="0" cy="300" r="1.3" style="animation-delay:-3s"/><circle class="rd-dust" cx="0" cy="150" r="1.6" style="animation-delay:-6s"/><circle class="rd-dust" cx="0" cy="90" r="1.1" style="animation-delay:-8s"/><circle class="rd-dust" cx="0" cy="430" r="1.4" style="animation-delay:-4.5s"/>
+  <rect class="rd-flash" width="1000" height="480" fill="#ffe7b0"/>
+  <g class="rd-grain"><rect x="-10" y="-10" width="1020" height="500" filter="url(#rdGrainF)"/></g>
+  <rect width="1000" height="480" fill="url(#rdVig)"/>
+  <rect width="1000" height="20" fill="#000"/><rect y="460" width="1000" height="20" fill="#000"/>
+</svg>

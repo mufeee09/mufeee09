@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="Chapter two: the proclamations"><!--FONTS--><style>.f-slab{font-family:'Alfa Slab One',Rockwell,Georgia,serif}.f-cond{font-family:Oswald,'Arial Narrow',sans-serif}.f-print{font-family:'IM Fell English',Georgia,serif}.f-sc{font-family:'IM Fell English SC',Georgia,serif}.f-hand{font-family:'Cedarville Cursive',cursive}.rd-rule{stroke:#b08d57;stroke-width:1.2}.rd-dia{fill:#9b1d16;transform-box:fill-box;transform-origin:center;animation:rdspin 6s ease-in-out infinite}@keyframes rdspin{0%,80%{transform:rotate(0)}100%{transform:rotate(180deg)}}</style><defs><path id="rdDiamond" d="M0 -6L6 0L0 6L-6 0Z" /></defs>
+  <path class="rd-rule" d="M20 35H380M620 35H980"/><path class="rd-rule" d="M60 41H380M620 41H940" style="stroke-opacity:.45"/>
+  <use href="#rdDiamond" class="rd-dia" x="390" y="38"/><use href="#rdDiamond" class="rd-dia" x="610" y="38"/>
+  <text class="f-cond" x="500" y="22" text-anchor="middle" style="font-size:12px;font-weight:500;fill:#b08d57;letter-spacing:7px">CHAPTER II</text>
+  <text class="f-cond" x="500" y="54" text-anchor="middle" style="font-size:26px;font-weight:600;fill:#efe6d2;letter-spacing:5px">THE PROCLAMATIONS</text>
+</svg>

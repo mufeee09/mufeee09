@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 480 640" role="img" aria-label="Proclamation poster: Ritecard, digital business card SaaS with six themes, version one in production"><!--FONTS--><style>.f-slab{font-family:'Alfa Slab One',Rockwell,Georgia,serif}.f-cond{font-family:Oswald,'Arial Narrow',sans-serif}.f-print{font-family:'IM Fell English',Georgia,serif}.f-sc{font-family:'IM Fell English SC',Georgia,serif}.f-hand{font-family:'Cedarville Cursive',cursive}</style><defs><g id="pcHand"><rect x="0" y="4" width="7" height="17" rx="1" fill="#2a2a2a"/><path d="M7 5H18Q20 2 23 3H40Q44 3 44 6.5Q44 10 40 10H27V10Q29 10 29 13Q29 16 26 16Q29 16 29 19Q29 22 26 22H12Q9 22 7 20Z" fill="#2a2a2a"/><path d="M19 13H26M18 16H26M17 19H25" stroke="#e8e4d8" stroke-width="1"/></g></defs><style>
+    .pc-paper{fill:#e8e4d8}
+    .pc-curl{transform-box:fill-box;transform-origin:top;animation:pccurl 5s ease-in-out infinite}
+    .pc-ink{fill:#2a2a2a}
+    .pc-stamp{transform-box:fill-box;transform-origin:center;opacity:0;animation:pcstamp 7s ease-out infinite}
+    .pc-hand{animation:pchand 1.6s ease-in-out infinite alternate}
+    .pc-handr{animation:pchandr 1.6s ease-in-out infinite alternate}
+    .pc-sk{fill:none;stroke:#2a2a2a;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    @keyframes pccurl{0%,100%{transform:skewX(0) scaleY(1)}50%{transform:skewX(.6deg) scaleY(.996)}}
+    @keyframes pcstamp{0%,30%{opacity:0;transform:scale(1.8) rotate(-12deg)}36%,92%{opacity:.88;transform:scale(1) rotate(-12deg)}100%{opacity:0;transform:scale(1) rotate(-12deg)}}
+    @keyframes pchand{from{transform:translateX(0)}to{transform:translateX(5px)}}
+    @keyframes pchandr{from{transform:translateX(0)}to{transform:translateX(-5px)}}
+  </style><defs>
+    <linearGradient id="pcShade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".1"/><stop offset=".1" stop-color="#000" stop-opacity="0"/><stop offset=".9" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="pcTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".08" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="pcTex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="31"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .3  0 0 0 0 .28  0 0 0 .14 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <pattern id="pcHatch" width="3.5" height="3.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".9" height="3.5" fill="#2a2a2a" fill-opacity=".55"/></pattern>
+  </defs>
+  
+  <rect width="480" height="640" fill="#1a1d14"/>
+  <g class="pc-curl" style="animation-delay:-1.6s">
+    <path d="M14 20Q240 8 466 16L468 630L12 632Z" class="pc-paper"/><path d="M14 20Q240 8 466 16L468 630L12 632Z" class="pc-paper" filter="url(#pcTex)"/>
+    <path d="M14 20Q240 8 466 16L468 630L12 632Z" fill="url(#pcShade)"/><path d="M14 20Q240 8 466 16L468 630L12 632Z" fill="url(#pcTop)"/>
+    <text class="f-slab pc-ink" x="240" y="72" text-anchor="middle" style="font-size:40px;letter-spacing:1px">PROCLAMATION!</text>
+    <path d="M30 84H450" stroke="#2a2a2a" stroke-width="2"/>
+    <text class="f-cond pc-ink" x="240" y="118" text-anchor="middle" style="font-size:21px;font-weight:500">Wanted <tspan style="font-size:27px;font-weight:600">RIDING NOW</tspan></text>
+    <text class="f-cond pc-ink" x="240" y="192" text-anchor="middle" style="font-size:76px;font-weight:700;letter-spacing:1px">RITECARD</text>
+    <text class="f-cond pc-ink" x="240" y="216" text-anchor="middle" style="font-size:18px;font-weight:500">AKA: DIGITAL BUSINESS CARDS</text>
+    <path d="M150 232H330" stroke="#2a2a2a" stroke-width="1.4"/>
+    <text class="f-cond pc-ink" x="240" y="262" text-anchor="middle" style="font-size:17px;font-weight:500">WANTED FOR TURNING ONE OLD CODEBASE</text>
+    <text class="f-cond pc-ink" x="240" y="285" text-anchor="middle" style="font-size:17px;font-weight:500">INTO A SIX-THEME SAAS.</text>
+    <path d="M44 316H124M44 488H124M356 316H436M356 488H436" stroke="#2a2a2a" stroke-width="1.4"/>
+    <g class="f-print pc-ink" style="font-size:13.5px;font-weight:700" text-anchor="middle"><text x="84" y="340">Ritecard.</text><text x="84" y="360">Freelance,</text><text x="84" y="380">Aug 2026 to</text><text x="84" y="400">present.</text><text x="84" y="420">React, Redux,</text><text x="84" y="440">Vite, Node.js.</text></g>
+    <g class="f-cond pc-ink" style="font-size:14px" text-anchor="middle"><text x="396" y="338">SIX THEMES</text><text x="396" y="357">on ONE shared</text><text x="396" y="376">ENGINE.</text><text x="396" y="395">MULTI-LANGUAGE</text><text x="396" y="414">and SHIPPED</text><text x="396" y="433">to PRODUCTION</text><text x="396" y="452">via GITHUB.</text></g>
+    <rect x="140" y="308" width="200" height="190" fill="#ece8dc" stroke="#2a2a2a" stroke-width="2"/>
+    <rect x="146" y="314" width="188" height="178" fill="none" stroke="#2a2a2a" stroke-width=".6"/>
+    <g transform="rotate(-8 240 400)"><rect class="pc-sk" x="176" y="362" width="128" height="76" rx="5" style="stroke-width:2.2"/>
+      <rect x="176" y="362" width="44" height="76" fill="url(#pcHatch)" opacity=".4"/><circle class="pc-sk" cx="198" cy="392" r="11"/>
+      <path class="pc-sk" d="M230 384H290M230 398H280M230 412H266"/></g>
+      <path class="pc-sk" d="M300 344A22 22 0 0 1 300 376M310 336A34 34 0 0 1 310 384M320 328A46 46 0 0 1 320 392" style="stroke-width:1.6"/>
+    <text class="f-print pc-ink" x="240" y="526" text-anchor="middle" style="font-size:13px;font-style:italic">NFC tap-to-share and subscriptions on the roadmap</text>
+    <path d="M30 546H450M30 550H450" stroke="#2a2a2a" stroke-width="1.2"/>
+    <g class="pc-hand"><use href="#pcHand" x="40" y="572"/></g>
+    <g class="pc-handr"><use href="#pcHand" transform="translate(454 572) scale(-1 1)"/></g>
+    <text class="f-cond pc-ink" x="240" y="580" text-anchor="middle" style="font-size:16px;font-weight:500;letter-spacing:1px">VERSION ONE IN PRODUCTION</text>
+    <text class="f-cond pc-ink" x="240" y="606" text-anchor="middle" style="font-size:19px;font-weight:700;letter-spacing:1px">LIVE DEMO COMING SOON</text>
+    <g class="pc-stamp" style="animation-delay:-2.4s"><rect x="245" y="446" width="127" height="44" rx="4" fill="#e8e4d8" fill-opacity=".55" stroke="#9b1d16" stroke-width="3.5"/>
+      <text class="f-slab" x="308.5" y="476" text-anchor="middle" style="font-size:20px;fill:#9b1d16">IN PROD</text></g>
+  </g>
+</svg>

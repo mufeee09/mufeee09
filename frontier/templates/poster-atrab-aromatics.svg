@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 480 640" role="img" aria-label="Proclamation poster: Atrab Aromatics, perfume e-commerce store, live at atrabaromatics.vercel.app"><!--FONTS--><style>.f-slab{font-family:'Alfa Slab One',Rockwell,Georgia,serif}.f-cond{font-family:Oswald,'Arial Narrow',sans-serif}.f-print{font-family:'IM Fell English',Georgia,serif}.f-sc{font-family:'IM Fell English SC',Georgia,serif}.f-hand{font-family:'Cedarville Cursive',cursive}</style><defs><g id="pcHand"><rect x="0" y="4" width="7" height="17" rx="1" fill="#2a2a2a"/><path d="M7 5H18Q20 2 23 3H40Q44 3 44 6.5Q44 10 40 10H27V10Q29 10 29 13Q29 16 26 16Q29 16 29 19Q29 22 26 22H12Q9 22 7 20Z" fill="#2a2a2a"/><path d="M19 13H26M18 16H26M17 19H25" stroke="#e8e4d8" stroke-width="1"/></g></defs><style>
+    .pc-paper{fill:#e8e4d8}
+    .pc-curl{transform-box:fill-box;transform-origin:top;animation:pccurl 5s ease-in-out infinite}
+    .pc-ink{fill:#2a2a2a}
+    .pc-stamp{transform-box:fill-box;transform-origin:center;opacity:0;animation:pcstamp 7s ease-out infinite}
+    .pc-hand{animation:pchand 1.6s ease-in-out infinite alternate}
+    .pc-handr{animation:pchandr 1.6s ease-in-out infinite alternate}
+    .pc-sk{fill:none;stroke:#2a2a2a;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    @keyframes pccurl{0%,100%{transform:skewX(0) scaleY(1)}50%{transform:skewX(.6deg) scaleY(.996)}}
+    @keyframes pcstamp{0%,30%{opacity:0;transform:scale(1.8) rotate(-12deg)}36%,92%{opacity:.88;transform:scale(1) rotate(-12deg)}100%{opacity:0;transform:scale(1) rotate(-12deg)}}
+    @keyframes pchand{from{transform:translateX(0)}to{transform:translateX(5px)}}
+    @keyframes pchandr{from{transform:translateX(0)}to{transform:translateX(-5px)}}
+  </style><defs>
+    <linearGradient id="pcShade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".1"/><stop offset=".1" stop-color="#000" stop-opacity="0"/><stop offset=".9" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="pcTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".08" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="pcTex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="31"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .3  0 0 0 0 .28  0 0 0 .14 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <pattern id="pcHatch" width="3.5" height="3.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".9" height="3.5" fill="#2a2a2a" fill-opacity=".55"/></pattern>
+  </defs>
+  
+  <rect width="480" height="640" fill="#1a1d14"/>
+  <g class="pc-curl" style="animation-delay:-4.0s">
+    <path d="M14 20Q240 8 466 16L468 630L12 632Z" class="pc-paper"/><path d="M14 20Q240 8 466 16L468 630L12 632Z" class="pc-paper" filter="url(#pcTex)"/>
+    <path d="M14 20Q240 8 466 16L468 630L12 632Z" fill="url(#pcShade)"/><path d="M14 20Q240 8 466 16L468 630L12 632Z" fill="url(#pcTop)"/>
+    <text class="f-slab pc-ink" x="240" y="72" text-anchor="middle" style="font-size:40px;letter-spacing:1px">PROCLAMATION!</text>
+    <path d="M30 84H450" stroke="#2a2a2a" stroke-width="2"/>
+    <text class="f-cond pc-ink" x="240" y="118" text-anchor="middle" style="font-size:21px;font-weight:500">Wanted <tspan style="font-size:27px;font-weight:600">SHIPPED &amp; LIVE</tspan></text>
+    <text class="f-cond pc-ink" x="240" y="169" text-anchor="middle" style="font-size:47px;font-weight:700;letter-spacing:1px">ATRAB AROMATICS</text>
+    <text class="f-cond pc-ink" x="240" y="216" text-anchor="middle" style="font-size:18px;font-weight:500">AKA: PERFUME STOREFRONT</text>
+    <path d="M150 232H330" stroke="#2a2a2a" stroke-width="1.4"/>
+    <text class="f-cond pc-ink" x="240" y="262" text-anchor="middle" style="font-size:17px;font-weight:500">WANTED FOR SELLING FRAGRANCE WITH</text>
+    <text class="f-cond pc-ink" x="240" y="285" text-anchor="middle" style="font-size:17px;font-weight:500">VERIFIED ACCOUNTS &amp; RAZORPAY.</text>
+    <path d="M44 316H124M44 488H124M356 316H436M356 488H436" stroke="#2a2a2a" stroke-width="1.4"/>
+    <g class="f-print pc-ink" style="font-size:13.5px;font-weight:700" text-anchor="middle"><text x="84" y="340">Atrab</text><text x="84" y="360">Aromatics.</text><text x="84" y="380">Freelance,</text><text x="84" y="400">Oct 2026.</text><text x="84" y="420">React, Vite,</text><text x="84" y="440">Tailwind.</text></g>
+    <g class="f-cond pc-ink" style="font-size:14px" text-anchor="middle"><text x="396" y="338">RAZORPAY</text><text x="396" y="357">CHECKOUT for</text><text x="396" y="376">SECURE orders.</text><text x="396" y="395">EMAIL-</text><text x="396" y="414">VERIFIED</text><text x="396" y="433">ACCOUNTS</text><text x="396" y="452">ONLY.</text></g>
+    <rect x="140" y="308" width="200" height="190" fill="#ece8dc" stroke="#2a2a2a" stroke-width="2"/>
+    <rect x="146" y="314" width="188" height="178" fill="none" stroke="#2a2a2a" stroke-width=".6"/>
+    <path class="pc-sk" d="M206 384H274L284 404V456Q284 466 274 466H206Q196 466 196 456V404Z" style="stroke-width:2.2"/>
+      <path d="M206 384H274L284 404V456Q284 466 274 466H206Q196 466 196 456V404Z" fill="url(#pcHatch)" opacity=".3"/>
+      <path class="pc-sk" d="M226 384V366H254V384M222 366H258V352H222Z"/><path class="pc-sk" d="M212 420H268M212 436H256" style="stroke-width:1.2"/>
+      <path class="pc-sk" d="M294 360C304 350 300 340 310 332M302 372C314 364 312 352 322 346M286 350C292 340 288 332 296 324" style="stroke-width:1.2"/>
+    <text class="f-print pc-ink" x="240" y="526" text-anchor="middle" style="font-size:13px;font-style:italic">Product catalogue · admin API on Vercel serverless</text>
+    <path d="M30 546H450M30 550H450" stroke="#2a2a2a" stroke-width="1.2"/>
+    <g class="pc-hand"><use href="#pcHand" x="40" y="572"/></g>
+    <g class="pc-handr"><use href="#pcHand" transform="translate(454 572) scale(-1 1)"/></g>
+    <text class="f-cond pc-ink" x="240" y="580" text-anchor="middle" style="font-size:16px;font-weight:500;letter-spacing:1px">SEEN LIVE AT</text>
+    <text class="f-cond pc-ink" x="240" y="606" text-anchor="middle" style="font-size:19px;font-weight:700;letter-spacing:1px">ATRABAROMATICS.VERCEL.APP</text>
+    <g class="pc-stamp" style="animation-delay:-6.0s"><rect x="262" y="446" width="110" height="44" rx="4" fill="#e8e4d8" fill-opacity=".55" stroke="#9b1d16" stroke-width="3.5"/>
+      <text class="f-slab" x="317.0" y="476" text-anchor="middle" style="font-size:20px;fill:#9b1d16">LIVE</text></g>
+  </g>
+</svg>

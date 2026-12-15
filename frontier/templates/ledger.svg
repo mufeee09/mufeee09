@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="Ledger of real results: Vetsline API 8 seconds to 650 milliseconds, 400 plus users, 150 plus Razorpay payments; SamudhrikaLakshana 8 roles and 250 plus products; Q-APP 30 plus export orders a month; {{contributions}} GitHub contributions."><!--FONTS--><style>.f-slab{font-family:'Alfa Slab One',Rockwell,Georgia,serif}.f-cond{font-family:Oswald,'Arial Narrow',sans-serif}.f-print{font-family:'IM Fell English',Georgia,serif}.f-sc{font-family:'IM Fell English SC',Georgia,serif}.f-hand{font-family:'Cedarville Cursive',cursive}</style><defs><radialGradient id="rdBurn" cx=".5" cy=".5" r=".7"><stop offset=".62" stop-color="#8a5a2b" stop-opacity="0" /><stop offset=".92" stop-color="#6b3f17" stop-opacity=".55" /><stop offset="1" stop-color="#3b200b" stop-opacity=".85" /></radialGradient><filter id="rdTex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="4" seed="7" /><feColorMatrix values="0 0 0 0 .25  0 0 0 0 .15  0 0 0 0 .07  0 0 0 .3 0" /><feComposite in2="SourceGraphic" operator="in" /></filter><linearGradient id="rdPaper" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#ecdcb2" /><stop offset=".6" stop-color="#e0c994" /><stop offset="1" stop-color="#cfb27a" /></linearGradient></defs>
+  <style>
+    .lg-row{opacity:0;animation:lgrow 14s steps(1) infinite}
+    .lg-r1{animation-delay:.4s}.lg-r2{animation-delay:1s}.lg-r3{animation-delay:1.6s}.lg-r4{animation-delay:2.2s}.lg-r5{animation-delay:2.8s}.lg-r6{animation-delay:3.4s}.lg-r7{animation-delay:4s}
+    .lg-tot{opacity:0;animation:lgrow 14s steps(1) infinite;animation-delay:5s}
+    .lg-hand{font-family:"Cedarville Cursive","Segoe Script",cursive;fill:#23170f}
+    .lg-txt{font-family:"IM Fell English",Georgia,serif;fill:#23170f;font-size:16px}
+    .lg-proj{font-family:"Oswald","Arial Narrow",sans-serif;font-weight:500;fill:#5a3a22;font-size:13px;letter-spacing:1px}
+    @keyframes lgrow{0%{opacity:0}1%,95%{opacity:1}100%{opacity:0}}
+  </style>
+  <rect width="1000" height="420" rx="12" fill="#1c1410"/>
+  <path d="M24 20L976 16L978 402L22 404Z" fill="url(#rdPaper)"/><path d="M24 20L976 16L978 402L22 404Z" fill="url(#rdPaper)" filter="url(#rdTex)"/>
+  <path d="M24 20L976 16L978 402L22 404Z" fill="url(#rdBurn)" opacity=".55"/>
+  <text class="f-slab" x="50" y="64" style="font-size:24px;fill:#23170f">ACCOUNT OF MOHAMED MUFEED J</text>
+  <text class="f-cond" x="950" y="64" text-anchor="end" style="font-size:12px;font-weight:500;fill:#5a3a22;letter-spacing:2px">FOLIO 2026 · DUBAI</text>
+  <path d="M50 78H950M50 82H950" stroke="#9b1d16" stroke-width="1"/>
+  <g class="f-cond" style="font-size:12px;font-weight:600;fill:#9b1d16;letter-spacing:2px"><text x="50" y="104">ENTRY</text><text x="560" y="104">PROJECT</text><text x="950" y="104" text-anchor="end">AMOUNT</text></g>
+  <path d="M540 90V340M780 90V340" stroke="#9b1d16" stroke-opacity=".45"/>
+  <path d="M50 112H950" stroke="#23170f" stroke-opacity=".4"/>
+  <g class="lg-row lg-r1"><text class="lg-txt" x="50" y="138">Average API response cut (90%+ faster)</text><text class="lg-proj" x="560" y="138">VETSLINE</text><text class="lg-hand" x="950" y="140" text-anchor="end" style="font-size:20px">8 s to 650 ms</text></g>
+  <g class="lg-row lg-r2"><text class="lg-txt" x="50" y="170">Users across Admin, Doctor &amp; Customer panels</text><text class="lg-proj" x="560" y="170">VETSLINE</text><text class="lg-hand" x="950" y="172" text-anchor="end" style="font-size:20px">400+</text></g>
+  <g class="lg-row lg-r3"><text class="lg-txt" x="50" y="202">Razorpay transactions processed</text><text class="lg-proj" x="560" y="202">VETSLINE</text><text class="lg-hand" x="950" y="204" text-anchor="end" style="font-size:20px">150+</text></g>
+  <g class="lg-row lg-r4"><text class="lg-txt" x="50" y="234">User roles governed by one RBAC system</text><text class="lg-proj" x="560" y="234">SAMUDHRIKALAKSHANA</text><text class="lg-hand" x="950" y="236" text-anchor="end" style="font-size:20px">8</text></g>
+  <g class="lg-row lg-r5"><text class="lg-txt" x="50" y="266">Products flowing between stakeholders</text><text class="lg-proj" x="560" y="266">SAMUDHRIKALAKSHANA</text><text class="lg-hand" x="950" y="268" text-anchor="end" style="font-size:20px">250+</text></g>
+  <g class="lg-row lg-r6"><text class="lg-txt" x="50" y="298">International export orders handled a month</text><text class="lg-proj" x="560" y="298">Q-APP</text><text class="lg-hand" x="950" y="300" text-anchor="end" style="font-size:20px">30+</text></g>
+  <g class="lg-row lg-r7"><text class="lg-txt" x="50" y="330">Contributions since March 2023</text><text class="lg-proj" x="560" y="330">GITHUB · LIVE</text><text class="lg-hand" x="950" y="332" text-anchor="end" style="font-size:20px;fill:#7a1d14">{{contributions}}</text></g>
+  <path d="M50 346H950M50 350H950" stroke="#23170f" stroke-width="1"/>
+  <g class="lg-tot"><text class="f-cond" x="50" y="380" style="font-size:15px;font-weight:600;fill:#23170f;letter-spacing:2px">CARRIED FORWARD: 10 PROJECTS · 4 LIVE SITES · 1.5+ YEARS IN PRODUCTION</text>
+  <text class="lg-hand" x="950" y="384" text-anchor="end" style="font-size:22px">Settled. — M.M.</text></g>
+</svg>
