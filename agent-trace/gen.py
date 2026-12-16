@@ -475,6 +475,105 @@ def memory(phone=False):
 </svg>'''
 
 
+# ------------------------------------------------------------------ activity (public contribution calendar)
+ACT_FILE = HERE / "activity.json"
+
+
+def load_activity():
+    """Last year of daily contributions from GitHub's public calendar; falls back to the saved copy."""
+    import urllib.request
+    try:
+        req = urllib.request.Request(f"https://github.com/users/{os.environ.get('PROFILE_USER', 'mufeee09')}/contributions",
+                                     headers={"X-Requested-With": "XMLHttpRequest", "User-Agent": "profile-builder"})
+        page = urllib.request.urlopen(req, timeout=30).read().decode()
+        cells = re.findall(r'data-date="(\d{4}-\d\d-\d\d)" id="(contribution-day-component-\d+-\d+)" data-level="(\d)"', page)
+        tips = dict(re.findall(r'<tool-tip[^>]*for="(contribution-day-component-\d+-\d+)"[^>]*>([^<]*)</tool-tip>', page))
+        total = int(re.search(r"([\d,]+)\s+contributions?\s+in the last year", page).group(1).replace(",", ""))
+        days = []
+        for d, cid, lvl in cells:
+            m = re.match(r"(\d+) contribution", tips.get(cid, ""))
+            days.append([d, int(m.group(1)) if m else 0, int(lvl)])
+        assert len(days) > 300, len(days)
+        act = {"total": total, "days": sorted(days)}
+        ACT_FILE.write_text(json.dumps(act) + "\n")
+        return act
+    except Exception as e:  # offline or the page changed: keep the last good copy
+        print("activity: using saved copy:", e)
+        return json.loads(ACT_FILE.read_text())
+
+
+ACT = load_activity()
+LEVEL = ["#0b1a22", "#0f4c5c", "#167f91", "#2bb8cc", "#7ef0ff"]
+
+
+def act_stats():
+    days = ACT["days"]
+    active = sum(1 for _, c, _ in days if c)
+    d, c, _ = max(days, key=lambda x: x[1])
+    best = dt.date.fromisoformat(d)
+    return [(f"{ACT['total']:,}", "contributions", "in the last year"), (str(active), "active days", f"of {len(days)}"),
+            (str(c), "busiest day", f"{best:%b} {best.day}, {best.year}"), (str(data["longest_days"]), "longest streak", "days in a row")]
+
+
+def _act_tile(x, y, w, h, big, v, lab, sub):
+    return (f'<g transform="translate({x} {y})"><rect width="{w}" height="{h}" rx="10" fill="#050c12" stroke="#14303c"/>'
+            f'<text x="12" y="{h * .52:.0f}" style="font:700 {big}px \'Segoe UI\',Helvetica,Arial,sans-serif;fill:#ecfeff">{esc(v)}</text>'
+            f'<text class="at-mono at-key" x="{20 + len(v) * big * .56:.0f}" y="{h * .52:.0f}" style="font-size:{big * .48:.1f}px">{esc(lab)}</text>'
+            f'<text class="at-mono at-dim" x="12" y="{h - 10}" style="font-size:{big * .43:.1f}px">{esc(sub)}</text></g>')
+
+
+def activity(phone=False):
+    days = ACT["days"]
+    first = dt.date.fromisoformat(days[0][0])
+    start = first - dt.timedelta(days=(first.weekday() + 1) % 7)  # weeks start on Sunday, like GitHub's graph
+    weeks = (dt.date.fromisoformat(days[-1][0]) - start).days // 7 + 1
+    show = 26 if phone else weeks
+    cell, stepx = (11, 14) if phone else (14, 17)
+    gx, gy = (36, 62) if phone else (62, 66)
+    first_week = weeks - show
+    rects, months, seen = [], [], set()
+    for d, c, lvl in days:
+        dd = dt.date.fromisoformat(d)
+        w, wd = (dd - start).days // 7 - first_week, (dd.weekday() + 1) % 7
+        if w < 0:
+            continue
+        x, y = gx + w * stepx, gy + wd * stepx
+        tip = f"{c} contribution{'s' if c != 1 else ''} on {dd:%b} {dd.day}"
+        rects.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.5" fill="{LEVEL[lvl]}"><title>{tip}</title></rect>')
+        if dd.day <= 7 and wd == 0 and (dd.year, dd.month) not in seen:
+            seen.add((dd.year, dd.month))
+            months.append(f'<text class="at-mono at-dim" x="{x}" y="{gy - 10}" style="font-size:{10 if phone else 11}px">{dd:%b}</text>')
+    gw = show * stepx
+    labels = "".join(f'<text class="at-mono at-dim" x="{gx - 8}" y="{gy + i * stepx + cell - 2}" text-anchor="end" style="font-size:{9 if phone else 10}px">{n}</text>'
+                     for i, n in ((1, "Mon"), (3, "Wed"), (5, "Fri")))
+    ly = gy + 7 * stepx + 4
+    lx = gx + gw - 5 * (cell + 3) - 36
+    legend = (f'<text class="at-mono at-dim" x="{lx - 6}" y="{ly + cell - 2}" text-anchor="end" style="font-size:10px">less</text>'
+              + "".join(f'<rect x="{lx + i * (cell + 3)}" y="{ly}" width="{cell}" height="{cell}" rx="2.5" fill="{col}"/>' for i, col in enumerate(LEVEL))
+              + f'<text class="at-mono at-dim" x="{lx + 5 * (cell + 3) + 4}" y="{ly + cell - 2}" style="font-size:10px">more</text>')
+    scan = (f'<rect class="at-actscan" x="{gx - 3}" y="{gy - 3}" width="{cell + 6}" height="{6 * stepx + cell + 6}" rx="4" fill="#67e8f9" fill-opacity=".12" '
+            f'stroke="#67e8f9" stroke-opacity=".75" style="filter:drop-shadow(0 0 6px #67e8f9);--sweep:{gw - stepx}px"/>')
+    stats = act_stats()
+    alt = (f"Contribution heatmap: {ACT['total']:,} contributions in the last year, {stats[1][0]} active days, "
+           f"busiest day {stats[2][2]} with {stats[2][0]}, longest streak {stats[3][0]} days.")
+    ty = gy + 7 * stepx + 30
+    if phone:
+        tiles = "".join(_act_tile(12 + (i % 2) * 202, ty + (i // 2) * 66, 194, 58, 20, *st) for i, st in enumerate(stats))
+        H = ty + 2 * 66 + 6
+        cap = js("// last 26 weeks · live from GitHub")
+        return (f'<svg viewBox="0 0 420 {H}" role="img" aria-label="{esc(alt)} Showing the last 26 weeks.">'
+                f'<rect x="1" y="1" width="418" height="{H - 2}" rx="14" fill="#03090e" stroke="#14303c"/>'
+                f'<text class="at-mono" x="14" y="24" style="font-size:11px">{cap}</text>'
+                f'{labels}{"".join(months)}{"".join(rects)}{scan}{legend}{tiles}</svg>')
+    tiles = "".join(_act_tile(gx + i * 229, ty, 215, 62, 24, *st) for i, st in enumerate(stats))
+    H = ty + 62 + 16
+    cap = js(f"// {ACT['total']:,} contributions in the last year · live from GitHub")
+    return (f'<svg viewBox="0 0 1000 {H}" role="img" aria-label="{esc(alt)}">'
+            f'<rect x="1" y="1" width="998" height="{H - 2}" rx="14" fill="#03090e" stroke="#14303c"/>'
+            f'<text class="at-mono" x="22" y="28" style="font-size:12px">{cap}</text>'
+            f'{labels}{"".join(months)}{"".join(rects)}{scan}{legend}{tiles}</svg>')
+
+
 # ------------------------------------------------------------------ contact
 CONTACTS = [("portfolio", "mohamedmufeed.pages.dev", "https://mohamedmufeed.pages.dev/", '<circle r="8"/><path d="M-8 0H8M0 -8C-4 -4 -4 4 0 8M0 -8C4 -4 4 4 0 8"/>'),
             ("linkedin", "in/mohamed-mufeed-j", "https://www.linkedin.com/in/mohamed-mufeed-j/", '<rect x="-8" y="-8" width="16" height="16" rx="3"/><path d="M-4 -1V5M-4 -4.2V-4M0 5V-1M0 1.5C0 -1 4 -2 4 1V5"/>'),
@@ -514,6 +613,7 @@ BASE_CSS = """
 .at-scan{animation:atscan 7s linear infinite}@keyframes atscan{from{transform:translateY(-90px)}to{transform:translateY(800px)}}
 .at-bob{animation:atbob 4s ease-in-out infinite}@keyframes atbob{50%{transform:translateY(-6px)}}
 .at-nudge{animation:atnudge 1.4s ease-in-out infinite}@keyframes atnudge{50%{transform:translateX(4px)}}
+.at-actscan{animation:atactscan 9s ease-in-out infinite alternate}@keyframes atactscan{from{transform:translateX(0)}to{transform:translateX(var(--sweep))}}
 .at-fill{transform-box:fill-box;transform-origin:left;animation:atfill 3.5s ease-in-out infinite alternate}@keyframes atfill{from{transform:scaleX(.55)}to{transform:scaleX(1)}}
 """
 
@@ -524,6 +624,7 @@ def pv(desk, phone):
 
 
 HEADS = [('await agent.metrics({ user: "mufeee09" });', "live from GitHub"),
+         ('await agent.activity({ range: "lastYear" });', "live from GitHub"),
          ("await agent.listProjects({ featured: true });", "4 of 11 results"),
          ("await agent.listTools({ registered: true });", "32 skills"),
          ('await agent.recall("career");', "agent.memory"),
@@ -543,7 +644,7 @@ def section(name, fn, *a):
     return pv(make(name, fn, *a), make(f"{name}-phone", fn, *a, True))
 
 
-SLUG = ["metrics", "projects", "tools", "memory", "contact"]
+SLUG = ["metrics", "activity", "projects", "tools", "memory", "contact"]
 h = [pv(make(f"head-{SLUG[i]}", header, c, l), make(f"head-{SLUG[i]}-phone", header, c, l, True)) for i, (c, l) in enumerate(HEADS)]
 
 
@@ -560,12 +661,14 @@ body = f'''{pv(make("banner", banner, DESK), make("banner-phone", banner, PHONE)
 {h[0]}
 {section("metrics", metrics)}
 {h[1]}
-<div class="grid2">{cards}</div>
+{section("activity", activity)}
 {h[2]}
-{section("tools", tools)}
+<div class="grid2">{cards}</div>
 {h[3]}
-{section("memory", memory)}
+{section("tools", tools)}
 {h[4]}
+{section("memory", memory)}
+{h[5]}
 <div class="grid3">{contacts}</div>'''
 
 
