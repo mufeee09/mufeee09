@@ -1,0 +1,49 @@
+name: Refresh agent trace profile
+
+on:
+  schedule:
+    - cron: "15 20 * * *"   # 00:15 in Dubai, daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "agent-trace/gen.py"
+      - "agent-trace/fonts/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install font tools
+        run: pip install fonttools brotli
+
+      - name: Render SVGs with live GitHub data
+        run: python agent-trace/gen.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add agent-trace/svg agent-trace/agent-trace.html frontier/data.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: refresh agent trace profile data"
+            git push
+          fi

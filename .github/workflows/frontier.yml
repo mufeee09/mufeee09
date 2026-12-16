@@ -1,15 +1,9 @@
 name: Refresh frontier profile
 
 on:
-  schedule:
-    - cron: "15 20 * * *"   # 00:15 in Dubai, daily
+  # Paused while the profile shows the Agent Trace design. To switch back, restore the
+  # frontier README (commit a190e43) and put the schedule and push triggers back.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "frontier/templates/**"
-      - "frontier/fonts/**"
-      - "frontier/build.py"
 
 permissions:
   contents: write
