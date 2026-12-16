@@ -25,6 +25,6 @@
   <g class="lg-row lg-r6"><text class="lg-txt" x="50" y="298">International export orders handled a month</text><text class="lg-proj" x="560" y="298">Q-APP</text><text class="lg-hand" x="950" y="300" text-anchor="end" style="font-size:20px">30+</text></g>
   <g class="lg-row lg-r7"><text class="lg-txt" x="50" y="330">Contributions since March 2023</text><text class="lg-proj" x="560" y="330">GITHUB · LIVE</text><text class="lg-hand" x="950" y="332" text-anchor="end" style="font-size:20px;fill:#7a1d14">{{contributions}}</text></g>
   <path d="M50 346H950M50 350H950" stroke="#23170f" stroke-width="1"/>
-  <g class="lg-tot"><text class="f-cond" x="50" y="380" style="font-size:15px;font-weight:600;fill:#23170f;letter-spacing:2px">CARRIED FORWARD: 10 PROJECTS · 4 LIVE SITES · 1.5+ YEARS IN PRODUCTION</text>
+  <g class="lg-tot"><text class="f-cond" x="50" y="380" style="font-size:15px;font-weight:600;fill:#23170f;letter-spacing:2px">CARRIED FORWARD: 11 PROJECTS · 4 LIVE SITES · 1.5+ YEARS IN PRODUCTION</text>
   <text class="lg-hand" x="950" y="384" text-anchor="end" style="font-size:22px">Settled. — M.M.</text></g>
 </svg>
